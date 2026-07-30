@@ -1,3 +1,4 @@
+#criação da minha classe
 class Category:
     def __init__ (self, nome):
         self.nome = nome

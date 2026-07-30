@@ -31,4 +31,3 @@ O aplicativo permite:
 
 ---
 
-## 📂 Estrutura do Projeto
